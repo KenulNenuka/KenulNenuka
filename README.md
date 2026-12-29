@@ -4,6 +4,8 @@
 
 I design and build websites and create digital art. I bring the two together through layout, typography, and artwork that fits each project.
 
+> 🎮 Behind the canvas, a darker first-person game is taking shape.
+
 ## Focus
 
 - **Web design** — layout, typography and websites.
