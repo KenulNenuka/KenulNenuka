@@ -3,3 +3,13 @@
 ## Web design & digital art
 
 I design and build websites and create digital art. I bring the two together through layout, typography, and artwork that fits each project.
+
+## Focus
+
+- **Web design** — layout, typography and websites.
+- **Digital art** — visual concepts and artwork for each project.
+- **Development** — turning ideas into practical side projects.
+
+## Featured project
+
+[Library Management System](https://github.com/KenulNenuka/Library--Connect-SQL-with-Python) — a Python and SQLite command-line project for managing library records.
